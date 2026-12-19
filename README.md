@@ -10,6 +10,13 @@ It turns the stock winter-dawn lighting into a late-evening scene:
 
 Models, the Christmas tree and the event itself are untouched. Only you see the change.
 
+> **Unofficial fan mod, not reviewed or approved by Wargaming.** It is a client-side visual change
+> only: it adds override files in `res_mods` (the folder the game provides for mods) and does not
+> modify the game's original files, run code inside the game, or affect gameplay. It's a visual mod
+> of the kind Wargaming's
+> [Game Client Modification Policy](https://worldofwarships.com/en/news/general-news/game-client-modification-policy/)
+> allows, but as with any mod not listed on the official Discord, you use it at your own risk.
+
 ![Ship and town at late evening](docs/ship-evening.jpg)
 ![Village and Christmas market](docs/village-panorama.jpg)
 ![Port overview](docs/port-overview.jpg)
@@ -57,5 +64,5 @@ Run them with `python -I tools/<script>.py ...`, then restart the game client.
 
 ## Disclaimer
 
-Fan-made, not affiliated with or endorsed by Wargaming. World of Warships and its game files are
+Unofficial fan mod, not affiliated with, reviewed or endorsed by Wargaming. Use at your own risk. World of Warships and its game files are
 property of Wargaming. The files under `installer/files` are modified copies of game files, included so the mod works.
