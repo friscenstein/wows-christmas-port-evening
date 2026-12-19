@@ -5,7 +5,8 @@ It turns the stock winter-dawn lighting into a late-evening scene:
 
 - a lower, redder sun and a darker, bluer sky and fog
 - more stars, and a slightly cool colour grade
-- *optional:* soft, unseen fill lights over the village
+- *optional:* soft, unseen dynamic lights: fill light over the village, warm lights on your ship
+  (deck, both sides and stern), and a light on the 2027 sign
 
 Models, the Christmas tree and the event itself are untouched. Only you see the change.
 
@@ -32,7 +33,7 @@ Each port is its own resource package (`res_packages/spaces_dock_*.pkg` with an 
 | File | What it controls |
 |---|---|
 | `spaces/Dock_NewYear2027/space.ubersettings` | Plain-text lighting: sun angle and colour, sky dome, fog, exposure, stars, colour grading |
-| `content/prefabs/Dock_NewYear2027/d_NewYear2027_garlandTree/*.prefab` | JSON object groups. The port's lamps are `particles/env_lightSource.xml` effect nodes, `Intensities = [R, G, B, size, 1, 1]`. The fill lights are added here. |
+| `content/prefabs/Dock_NewYear2027/d_NewYear2027_garlandTree/*.prefab` | JSON object groups. The port's lamps are `particles/env_lightSource.xml` effect nodes, `Intensities = [R, G, B, size, 1, 1]`. The fill lights are added here. Node keys must be hex strings, or the game silently drops the node. |
 
 ## Tools (for tweaking)
 
