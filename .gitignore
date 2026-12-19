@@ -1,0 +1,6 @@
+extracted/
+dist/
+work/
+__pycache__/
+wows_dir.txt
+*.christmasport-backup

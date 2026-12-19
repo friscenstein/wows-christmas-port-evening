@@ -1,0 +1,409 @@
+{
+	"rootNode": {
+		"name": "LAG079_ManWorkerBA",
+		"children": {
+			"eca3f9f": {
+				"name": "TreeGarlands",
+				"components": {
+					"Model component": {
+						"Model path": "content/location/misc/decoration/LMD623_NY27_TreeGarlands_Earthly/LMD623_NY27_TreeGarlands_Earthly.model"
+					}
+				}
+			},
+			"6cc14739": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-97.84500122070312,
+						2.5,
+						11.300000190734863,
+						1.0
+					]
+				],
+				"name": "light (5)",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							2.0,
+							1.0,
+							0.4000000059604645,
+							4.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			},
+			"be71bde7": {
+				"name": "FX",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_NewYear2027_Garland_Upgrade.xml"
+					}
+				}
+			},
+			"270829c6": {
+				"name": "LMW311_WoodenPlatformsPoles",
+				"components": {
+					"Model component": {
+						"Model path": "content/location/misc/wharf/LMW311_WoodenPlatformsPoles/LMW311_WoodenPlatformsPoles.model"
+					}
+				}
+			},
+			"f1110000": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-93.0,
+						2.6,
+						20.0,
+						1.0
+					]
+				],
+				"name": "fill_north",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							0.55,
+							0.38,
+							0.22,
+							5.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			},
+			"f1110001": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-87.0,
+						3.4,
+						25.0,
+						1.0
+					]
+				],
+				"name": "fill_north_hill",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							0.55,
+							0.38,
+							0.22,
+							5.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			},
+			"f1110002": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-93.0,
+						2.2,
+						8.0,
+						1.0
+					]
+				],
+				"name": "fill_east_market",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							0.55,
+							0.38,
+							0.22,
+							5.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			},
+			"f1110003": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-87.0,
+						2.3,
+						10.0,
+						1.0
+					]
+				],
+				"name": "fill_east",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							0.55,
+							0.38,
+							0.22,
+							5.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			},
+			"f1110004": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-93.0,
+						2.8,
+						1.0,
+						1.0
+					]
+				],
+				"name": "fill_south",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							0.55,
+							0.38,
+							0.22,
+							5.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			},
+			"f1110005": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-81.0,
+						2.5,
+						8.0,
+						1.0
+					]
+				],
+				"name": "fill_far_east",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							0.55,
+							0.38,
+							0.22,
+							5.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			},
+			"f1110006": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-104.0,
+						1.6,
+						0.0,
+						1.0
+					]
+				],
+				"name": "fill_quay_south",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							0.55,
+							0.38,
+							0.22,
+							5.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			},
+			"f1110007": {
+				"transform": [
+					[
+						1.0,
+						0.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						1.0,
+						0.0,
+						0.0
+					],
+					[
+						0.0,
+						0.0,
+						1.0,
+						0.0
+					],
+					[
+						-104.0,
+						2.0,
+						16.0,
+						1.0
+					]
+				],
+				"name": "fill_ship",
+				"components": {
+					"Effect component": {
+						"Effect path": "particles/env_lightSource.xml",
+						"Intensities": [
+							0.45,
+							0.32,
+							0.2,
+							4.0,
+							1.0,
+							1.0
+						]
+					}
+				}
+			}
+		}
+	}
+}
