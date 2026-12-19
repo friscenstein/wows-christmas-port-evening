@@ -10,6 +10,10 @@ It turns the stock winter-dawn lighting into a late-evening scene:
 
 Models, the Christmas tree and the event itself are untouched. Only you see the change.
 
+![Ship and town at late evening](docs/ship-evening.jpg)
+![Village and Christmas market](docs/village-panorama.jpg)
+![Port overview](docs/port-overview.jpg)
+
 ## Install / uninstall
 
 1. Download `ChristmasPort_LateEvening.zip` from **Releases** and unzip it anywhere.
@@ -24,6 +28,8 @@ Models, the Christmas tree and the event itself are untouched. Only you see the 
   Uninstall only deletes files that exactly match this mod's.
 - Aslain modpack users: the mod is also placed in `Aslain_Modpack\Custom_mods`, so modpack reinstalls keep it.
 - After a game update, run `Install.bat` again.
+- Upgrading: just run the new version's `Install.bat`. It recognises files from earlier versions
+  (`known_hashes.txt`), so it doesn't back them up, and uninstall removes any version.
 
 ## How it works
 

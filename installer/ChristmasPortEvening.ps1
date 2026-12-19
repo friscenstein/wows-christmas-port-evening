@@ -102,6 +102,13 @@ function Get-Targets($game) {
     return $t
 }
 
+# SHA-256 of every file any released version of this mod has installed (see known_hashes.txt).
+# Lets an upgrade replace old-version files without backing them up, and lets uninstall remove them.
+$KnownFile = Join-Path $Here 'known_hashes.txt'
+$Known = @()
+if (Test-Path $KnownFile) { $Known = @(Get-Content $KnownFile | Where-Object { $_ -match '\S' } | ForEach-Object { $_.Trim() }) }
+function Test-OurFile($p) { return ($Known -contains (Get-Hash $p)) }
+
 function Get-Hash($p) {
     $sha = [System.Security.Cryptography.SHA256]::Create()
     try { [BitConverter]::ToString($sha.ComputeHash([System.IO.File]::ReadAllBytes($p))) } finally { $sha.Dispose() }
@@ -120,7 +127,7 @@ function Install-Mod($game) {
                 $src = Join-Path $FilesRoot $rel
                 $dst = Join-Path $target $rel
                 New-Item -ItemType Directory -Force -Path (Split-Path $dst) | Out-Null
-                if ((Test-Path $dst) -and -not (Test-Path ($dst + $BakSuffix)) -and ((Get-Hash $dst) -ne (Get-Hash $src))) {
+                if ((Test-Path $dst) -and -not (Test-Path ($dst + $BakSuffix)) -and -not (Test-OurFile $dst) -and ((Get-Hash $dst) -ne (Get-Hash $src))) {
                     Copy-Item $dst ($dst + $BakSuffix)   # someone else's file: keep it for uninstall
                     Write-Host "   backed up existing $rel" -ForegroundColor DarkYellow
                 }
@@ -151,14 +158,14 @@ function Uninstall-Mod($game) {
         foreach ($rel in ($Components.Values | ForEach-Object { $_ })) {
             $dst = Join-Path $target $rel
             if (-not (Test-Path $dst)) { continue }
-            if ((Get-Hash $dst) -eq (Get-Hash (Join-Path $FilesRoot $rel))) {
+            if ((Test-OurFile $dst) -or ((Get-Hash $dst) -eq (Get-Hash (Join-Path $FilesRoot $rel)))) {
                 Remove-Item $dst
                 if (Test-Path ($dst + $BakSuffix)) { Move-Item ($dst + $BakSuffix) $dst; $what = 'restored original' } else { $what = 'removed' }
                 Write-Host "   $what  $dst"
                 $removed++
                 Remove-EmptyDirs (Split-Path $dst) (Join-Path $target 'res_mods')
             } else {
-                Write-Host "   skipped (not this mod's file, or a different version): $dst" -ForegroundColor DarkYellow
+                Write-Host "   skipped (not this mod's file): $dst" -ForegroundColor DarkYellow
             }
         }
     }
